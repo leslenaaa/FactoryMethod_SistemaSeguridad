@@ -13,7 +13,7 @@ namespace SistemaDeSeguridad.Productos
 
         public void Activar()
         {
-            Console.WriteLine($"[{ObtenerTipo}] - ¡ALARMA ACTIVADA! - ¡Monitoreo Necesario!");
+            Console.WriteLine($"[{ObtenerTipo()}] - ¡ALARMA ACTIVADA! - ¡Monitoreo Necesario!");
         }
     }
 }
